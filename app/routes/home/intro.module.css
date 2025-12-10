@@ -1,16 +1,19 @@
 .intro {
   height: 100vh;
   display: flex;
-  align-items: center;
-  justify-content: center;
+  align-items: flex-start;
+  justify-content: flex-start;
   flex-direction: column;
+  padding-top: var(--space3XL);
 }
 
 .text {
   max-width: 1024px;
   width: 100%;
   position: relative;
-  top: calc(var(--spaceL) * -1);
+  top: 0;
+  padding-left: var(--spaceXL);
+  padding-right: var(--spaceXL);
 
   @media (--mediaDesktop) {
     max-width: 920px;
@@ -21,15 +24,19 @@
   }
 
   @media (--mediaMobile) {
-    top: calc(var(--space3XL) * -1);
+    padding-top: var(--spaceL);
+    padding-left: var(--spaceL);
+    padding-right: var(--spaceL);
   }
 
   @media (--mediaMobileS) {
-    top: calc(var(--spaceXL) * -1);
+    padding-top: var(--spaceM);
+    padding-left: var(--spaceM);
+    padding-right: var(--spaceM);
   }
 
   @media (max-width: 820px) and (max-height: 420px) {
-    top: calc(var(--spaceM) * -1);
+    padding-top: var(--spaceS);
   }
 }
 
