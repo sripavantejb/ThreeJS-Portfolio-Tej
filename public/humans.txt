@@ -1,0 +1,43 @@
+__  __  __
+\ \ \ \ \/
+ \ \/\ \
+  \/  \/
+
+The humans.txt file explains the team, technology,
+and graphic assets behind this site humanstxt.org.
+
+_______________________________________________________________________________
+
+DEVELOPER | デベロッパー
+
+Sri Pavan Tej Balam
+Full-stack Developer | Mobile App Developer | Media Creator | Startup Builder
+
+Development tools:
+React
+Next.js
+Flutter
+Node.js
+MongoDB
+TypeScript
+
+github.com/sripavantejb
+linkedin.com/in/sripavantejbalam
+youtube.com/@thedevkidd
+
+_______________________________________________________________________________
+
+TECHNOLOGY | テクノロジー
+
+React
+Remix
+Three.js
+Framer Motion
+
+_______________________________________________________________________________
+
+FONTS | フォント
+
+Gotham
+IPA Gothic Regular
+Hiragino Kaku Gothic W8
